@@ -1,0 +1,12 @@
+package com.medcart.product.model;
+
+public enum Category {
+    PAIN_AND_FEVER,
+    ANTIBIOTICS_AND_RX,
+    COLD_AND_ALLERGY,
+    VITAMINS_AND_SUPPLEMENTS,
+    DIABETES_AND_HEART,
+    FIRST_AID_AND_DEVICES,
+    PERSONAL_AND_SKIN_CARE,
+    MOTHER_AND_BABY_CARE
+}

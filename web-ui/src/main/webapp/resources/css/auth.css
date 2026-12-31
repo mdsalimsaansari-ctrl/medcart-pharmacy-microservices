@@ -1,0 +1,88 @@
+.auth-body {
+    min-height: 100vh;
+    background: var(--mc-bg);
+}
+.auth-wrapper {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+}
+.auth-brand-panel {
+    background: linear-gradient(155deg, #0a2024 0%, #0f766e 100%);
+    color: #ffffff;
+    padding: 48px 52px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.auth-brand-copy h1 {
+    font-size: 2.2rem;
+    line-height: 1.2;
+    margin: 0 0 14px;
+    letter-spacing: -0.02em;
+}
+.auth-brand-copy p {
+    color: #c8e2d1;
+    font-size: 0.98rem;
+    max-width: 440px;
+}
+.auth-service-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.auth-service-pills span {
+    font-family: var(--mc-mono);
+    font-size: 0.76rem;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #bbf7d0;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.auth-form-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px;
+}
+.auth-form-card {
+    width: 100%;
+    max-width: 430px;
+    background: #ffffff;
+    border: 1px solid var(--mc-border);
+    border-radius: var(--mc-radius-lg);
+    padding: 32px;
+    box-shadow: var(--mc-shadow);
+}
+.auth-header h2 { margin: 0 0 6px; font-size: 1.5rem; letter-spacing: -0.02em; }
+.auth-header p { margin: 0 0 22px; font-size: 0.88rem; }
+.demo-accounts {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--mc-border);
+}
+.demo-label { font-size: 0.78rem; color: var(--mc-text-muted); margin-bottom: 10px; }
+.demo-chips { display: flex; gap: 10px; }
+.chip-btn {
+    flex: 1;
+    padding: 8px 12px;
+    border-radius: var(--mc-radius-sm);
+    border: 1px solid var(--mc-border-strong);
+    background: #f5f9f6;
+    color: var(--mc-text);
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+.chip-btn:hover { border-color: var(--mc-primary); background: var(--mc-primary-soft); }
+.chip-admin { background: #faf5ff; border-color: #d8b4fe; color: #6b21a8; }
+.chip-admin:hover { background: #f3e8ff; border-color: #9333ea; }
+.auth-switch { text-align: center; font-size: 0.86rem; margin: 14px 0 0; }
+
+@media (max-width: 860px) {
+    .auth-wrapper { grid-template-columns: 1fr; }
+    .auth-brand-panel { padding: 28px 24px; gap: 24px; }
+    .auth-brand-copy h1 { font-size: 1.55rem; }
+}

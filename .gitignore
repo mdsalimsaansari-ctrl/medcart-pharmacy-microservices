@@ -1,0 +1,46 @@
+# Compiled class files & build directories
+**/target/
+*.class
+
+# Log files
+*.log
+*.log.*
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse / VS Code
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# In-memory / local database artifacts
+*.h2.db
+*.trace.db
+*.mv.db
+data/
+api-gateway/data/
+postgres-data/
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# Markdown documentation files
+*.md

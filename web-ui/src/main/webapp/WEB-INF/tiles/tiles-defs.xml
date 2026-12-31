@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    MedCart Tiles Layout Specification (Documentation / Reference Mirror)
+    Runtime binding lives in com.medcart.ui.config.TilesLayoutRegistry
+    because Apache Tiles 3 targets javax.servlet (incompatible with Spring Boot 3 / Tomcat 10.1).
+-->
+<tiles-definitions>
+    <!-- Base Storefront Layout -->
+    <definition name="baseLayout" template="/WEB-INF/tiles/layout/baseLayout.jsp">
+        <put-attribute name="meta" value="/WEB-INF/tiles/common/meta.jsp"/>
+        <put-attribute name="navbar" value="/WEB-INF/tiles/common/navbar.jsp"/>
+        <put-attribute name="footer" value="/WEB-INF/tiles/common/footer.jsp"/>
+        <put-attribute name="toast" value="/WEB-INF/tiles/common/toast.jsp"/>
+        <put-attribute name="scripts" value="/WEB-INF/tiles/common/scripts.jsp"/>
+    </definition>
+
+    <!-- Storefront Pages -->
+    <definition name="store.home" extends="baseLayout">
+        <put-attribute name="title" value="MedCart — Fresh Groceries Delivered"/>
+        <put-attribute name="body" value="/WEB-INF/views/store/home.jsp"/>
+        <put-attribute name="pageCss" value="/resources/css/store.css"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/home.js"/>
+    </definition>
+    <definition name="store.products" extends="baseLayout">
+        <put-attribute name="title" value="Shop Catalog — MedCart"/>
+        <put-attribute name="body" value="/WEB-INF/views/store/products.jsp"/>
+        <put-attribute name="pageCss" value="/resources/css/store.css"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/products.js"/>
+    </definition>
+    <definition name="store.productDetail" extends="baseLayout">
+        <put-attribute name="title" value="Product Details — MedCart"/>
+        <put-attribute name="body" value="/WEB-INF/views/store/product-detail.jsp"/>
+        <put-attribute name="pageCss" value="/resources/css/store.css"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/product-detail.js"/>
+    </definition>
+    <definition name="store.cart" extends="baseLayout">
+        <put-attribute name="title" value="Shopping Cart &amp; Checkout — MedCart"/>
+        <put-attribute name="body" value="/WEB-INF/views/store/cart.jsp"/>
+        <put-attribute name="pageCss" value="/resources/css/store.css"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/cart.js"/>
+    </definition>
+    <definition name="store.orders" extends="baseLayout">
+        <put-attribute name="title" value="My Orders — MedCart"/>
+        <put-attribute name="body" value="/WEB-INF/views/store/orders.jsp"/>
+        <put-attribute name="pageCss" value="/resources/css/store.css"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/orders.js"/>
+    </definition>
+    <definition name="store.orderDetail" extends="baseLayout">
+        <put-attribute name="title" value="Order Receipt — MedCart"/>
+        <put-attribute name="body" value="/WEB-INF/views/store/order-detail.jsp"/>
+        <put-attribute name="pageCss" value="/resources/css/store.css"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/order-detail.js"/>
+    </definition>
+
+    <!-- Auth Layout -->
+    <definition name="authLayout" template="/WEB-INF/tiles/layout/authLayout.jsp">
+        <put-attribute name="meta" value="/WEB-INF/tiles/common/meta.jsp"/>
+        <put-attribute name="toast" value="/WEB-INF/tiles/common/toast.jsp"/>
+        <put-attribute name="scripts" value="/WEB-INF/tiles/common/scripts.jsp"/>
+    </definition>
+    <definition name="auth.login" extends="authLayout">
+        <put-attribute name="body" value="/WEB-INF/views/auth/login.jsp"/>
+        <put-attribute name="pageCss" value="/resources/css/auth.css"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/login.js"/>
+    </definition>
+    <definition name="auth.register" extends="authLayout">
+        <put-attribute name="body" value="/WEB-INF/views/auth/register.jsp"/>
+        <put-attribute name="pageCss" value="/resources/css/auth.css"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/register.js"/>
+    </definition>
+
+    <!-- Admin Layout -->
+    <definition name="adminLayout" template="/WEB-INF/tiles/layout/adminLayout.jsp">
+        <put-attribute name="meta" value="/WEB-INF/tiles/common/meta.jsp"/>
+        <put-attribute name="sidebar" value="/WEB-INF/tiles/common/adminSidebar.jsp"/>
+        <put-attribute name="toast" value="/WEB-INF/tiles/common/toast.jsp"/>
+        <put-attribute name="scripts" value="/WEB-INF/tiles/common/scripts.jsp"/>
+    </definition>
+    <definition name="admin.dashboard" extends="adminLayout">
+        <put-attribute name="body" value="/WEB-INF/views/admin/dashboard.jsp"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/admin-dashboard.js"/>
+    </definition>
+    <definition name="admin.products" extends="adminLayout">
+        <put-attribute name="body" value="/WEB-INF/views/admin/products.jsp"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/admin-products.js"/>
+    </definition>
+    <definition name="admin.inventory" extends="adminLayout">
+        <put-attribute name="body" value="/WEB-INF/views/admin/inventory.jsp"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/admin-inventory.js"/>
+    </definition>
+    <definition name="admin.orders" extends="adminLayout">
+        <put-attribute name="body" value="/WEB-INF/views/admin/orders.jsp"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/admin-orders.js"/>
+    </definition>
+    <definition name="admin.users" extends="adminLayout">
+        <put-attribute name="body" value="/WEB-INF/views/admin/users.jsp"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/admin-users.js"/>
+    </definition>
+    <definition name="admin.system" extends="adminLayout">
+        <put-attribute name="body" value="/WEB-INF/views/admin/system.jsp"/>
+        <put-attribute name="pageJs" value="/resources/js/pages/admin-system.js"/>
+    </definition>
+</tiles-definitions>
